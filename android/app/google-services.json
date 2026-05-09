@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929767755300",
+    "project_id": "food-calorie-scanner-a1b9a",
+    "storage_bucket": "food-calorie-scanner-a1b9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929767755300:android:f22267d5f538b131ac52b1",
+        "android_client_info": {
+          "package_name": "com.example.foodscanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFqMUVflrPG48uWsrKy86s2OoASX7bDeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
